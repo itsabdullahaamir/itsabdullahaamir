@@ -1,0 +1,12 @@
+{
+  "ballId": 0,
+  "innings": 1,
+  "runs": 0,
+  "wickets": 0,
+  "balls": 0,
+  "next": "full",
+  "last": null,
+  "over": [],
+  "best": null,
+  "batters": {}
+}

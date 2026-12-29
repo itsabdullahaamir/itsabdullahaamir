@@ -1,115 +1,47 @@
-<div align="center">
+# Hi, I'm Abdullah. I'm bowling.
 
-```
-* You've encountered ABDULLAH AAMIR.
-```
+You and everyone else on the internet are one batting side. I tell you what's coming, you pick a shot, and the ball gets bowled for real, right here. It takes about a minute.
 
-# ⭐ Abdullah Aamir
+<!-- match:start -->
+<p align="center"><img src="assets/board-0.svg" width="100%" alt="Pixel cricket board. The internet is 0/0 after 0.0 overs. Abdullah says he is bowling a full one next."></p>
+<p align="center"><a href="https://github.com/itsabdullahaamir/itsabdullahaamir/issues/new?title=shot%3A+drive&body=Press%20Create%20and%20leave%20the%20title%20alone.%20The%20ball%20gets%20bowled%20in%20about%20a%20minute."><img src="assets/drive.svg" height="44" alt="Drive"></a> <a href="https://github.com/itsabdullahaamir/itsabdullahaamir/issues/new?title=shot%3A+pull&body=Press%20Create%20and%20leave%20the%20title%20alone.%20The%20ball%20gets%20bowled%20in%20about%20a%20minute."><img src="assets/pull.svg" height="44" alt="Pull"></a> <a href="https://github.com/itsabdullahaamir/itsabdullahaamir/issues/new?title=shot%3A+sweep&body=Press%20Create%20and%20leave%20the%20title%20alone.%20The%20ball%20gets%20bowled%20in%20about%20a%20minute."><img src="assets/sweep.svg" height="44" alt="Sweep"></a> <a href="https://github.com/itsabdullahaamir/itsabdullahaamir/issues/new?title=shot%3A+defend&body=Press%20Create%20and%20leave%20the%20title%20alone.%20The%20ball%20gets%20bowled%20in%20about%20a%20minute."><img src="assets/defend.svg" height="44" alt="Defend"></a></p>
+<!-- match:end -->
 
-**Student of BS-CS @ FAST-NUCES, Islamabad**
-*Exploring Game Development & Artificial Intelligence*
+<details>
+<summary>How this works</summary>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Determination+Mono&size=22&pause=1000&color=F7F7F7&background=1A1A2EFF&center=true&vCenter=true&width=600&lines=%2A+You+feel+like+something+is+about+to+happen...;LOADING+SKILLS...+%5BOK%5D;LOADING+PROJECTS...+%5BOK%5D;STAY+DETERMINED.)
+<br>
 
-</div>
+Picking a shot opens a GitHub issue with the title already filled in. Press **Create** and leave the rest alone. A small script bowls the ball, redraws this page, replies to you and closes the issue. Your username goes on the scoreboard.
 
----
+An innings is five overs or five wickets, whichever hurts first. Every ball has one shot that suits it: **drive** the full one, **pull** the short one, **sweep** the spin, **defend** the yorker. I tell the truth about what I'm bowling, mostly.
 
-### 📖 CHAPTER 1: The Beginning
+The code is in [`game/`](game). There's no server and there are no dependencies.
 
-> *"Despite everything, it's still you."*
+</details>
 
-A second-year Computer Science student who wandered into the world of code and decided to stay. Currently balancing lecture halls, late-night debugging sessions, and the eternal quest to make something worth showing.
+## Between overs
 
-```yaml
-Class:        Computer Science Student
-Level:        2nd Year (BS-CS)
-Location:     Islamabad, Pakistan
-Current Quest: Exploring Game Dev & AI
-HP:           ████████░░  Caffeine-dependent
-LOVE:         1  (still learning what that means in this world)
-```
+I study computer science at FAST-NUCES in Islamabad. I'm also a teaching assistant there, I run a student society, and in October 2026 I ran a programming competition for 99 teams, during which the network died. We finished anyway.
 
----
+Most of what I make starts as a question I can't leave alone.
 
-### 🎮 CHAPTER 2: Inventory
+**Does disease follow the weather?** I'm a research assistant on a project asking that about Pakistan. So far the hard part has been finding the data.
 
-<div align="center">
+**Can an AI prove it isn't making things up?** [PokaYoke](https://itsabdullahaamir.github.io/PortfolioWebsite/case/pokayoke) checks data before it reaches a database, and every problem it reports has to come with evidence. I did the framing, the plan, the testing and the pitch. [Rayyan and Ibtasaam](https://github.com/rayyan-41/pokayoke) did the engineering.
 
-![Assembly](https://img.shields.io/badge/Assembly-000000?style=for-the-badge&logo=assemblyscript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Is that job abroad real?** Paste the offer into [Parwana](https://github.com/itsabdullahaamir/parwana) and it checks the agency against the government's register, then drafts your complaint. Made at a hackathon, in a team of four.
 
-</div>
+**What if a whole city shared one map?** In [CityMind](https://github.com/ALI-Z-Ather/CityMind), one flooded road changes everybody's plans. Built in a team of three.
 
-```
-> Check INVENTORY
+**Can you write Mario in Assembly?** [Yes](https://github.com/itsabdullahaamir/MarioInAssemblyAndIrvine). I wouldn't.
 
-* Assembly Lab Codes (Irvine32)
-* A questionable amount of Mario sprites
-* One (1) burning curiosity about how games are made
-* Determination
-```
+**Can a résumé be a video game?** [Also yes](https://itsabdullahaamir.github.io/PortfolioWebsite/game). There's [a normal one](https://itsabdullahaamir.github.io/PortfolioWebsite/) too, for people with meetings.
 
----
+That's the interesting part. The bragging fits in one line: first of 313 in my batch, and first place, with my team, at the national final of the 2026 National AI Hackathon.
 
-### ⚔️ CHAPTER 3: Notable Encounters
+## Come and say something
 
-<table align="center">
-<tr>
-<td width="50%">
+Write to me if you need a hackathon teammate, if you have an internship or a research problem going, or if you think you could pick a better Pakistan XI. I'll reply to all three. The third one will take longer.
 
-**🍄 MarioInAssemblyAndIrvine**
-*A boss fight against x86 Assembly.*
-Built Mario mechanics from near-scratch using the Irvine32 library — because if it works in Assembly, it works anywhere.
-
-</td>
-<td width="50%">
-
-**📐 AssemblyLabCodes**
-*The grind before the boss fight.*
-FAST-NUCES Assembly Lab tasks (Fall 2025) — every `MOV`, `CMP`, and `JMP` that led here.
-
-</td>
-</tr>
-</table>
-
----
-
-### 💾 CHAPTER 4: Save Point
-
-<div align="center">
-
-```
-· Save Point ·
-Abdullah's determination rose.
-```
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsabdullahaamir&show_icons=true&theme=midnight-purple&hide_border=true&title_color=F7F7F7&text_color=CCCCCC&icon_color=FF6AC1)
-
-</div>
-
----
-
-### 📞 CHAPTER 5: Ways to Reach Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-aamir-b7339b242/)
-
-</div>
-
-<div align="center">s
-
-```
-* This choice will be remembered.
-* [ FOLLOW ]   [ IGNORE ]
-
-* You chose to check out itsabdullahaamir's profile.
-* Thanks for stopping by.
-```
-
-**— To be continued —**
-
-</div>
+[Email](mailto:abdullahaamir2306@gmail.com) · [LinkedIn](https://linkedin.com/in/itsabdullahaamir) · [Portfolio](https://itsabdullahaamir.github.io/PortfolioWebsite/)

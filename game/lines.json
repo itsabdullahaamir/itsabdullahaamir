@@ -1,0 +1,46 @@
+{
+  "wicket": [
+    "Bowled. I'd say sorry, but I've been working on that one.",
+    "Stumps everywhere. Someone has to pick those up. Me, probably.",
+    "Bowled. You can blame the pitch. Everyone does.",
+    "Bowled. It was a lovely shot, just not at the ball.",
+    "Gone. You can't review that. The stumps are in three places.",
+    "Bowled. I support Pakistan, so I know exactly how you feel."
+  ],
+  "0": [
+    "Dot ball. Nothing happened, and I enjoyed it.",
+    "Beaten. The ball is fine, thanks for asking.",
+    "Dot ball. The crowd has started checking its phones.",
+    "No run. We can stay here all day, I've done group projects."
+  ],
+  "1": [
+    "A single. Sensible. I'd have you in my group project.",
+    "One run. It all counts, apparently.",
+    "Pushed for one. Nobody clapped, but I saw it."
+  ],
+  "2": [
+    "Two runs. The fielder jogged. We'll be having a talk.",
+    "Two. Good running, for someone sitting down.",
+    "Back for the second. Ambitious. Annoying, too."
+  ],
+  "4": [
+    "Four. I'd like to see the field-setter. It's me. I set the field.",
+    "Four runs. Fine. That was a good shot.",
+    "To the rope. I've made a note of your username.",
+    "Four. That one was for the spreadsheet."
+  ],
+  "6": [
+    "Six. We'll need another ball.",
+    "Six. I'm choosing to call that a learning outcome.",
+    "Into the stands. I'm not fetching it.",
+    "Six. I've seen enough. I'm bowling the next one too, sadly."
+  ],
+  "bluff": [
+    "I said {said}. I bowled {bowled}. I lied."
+  ],
+  "innings": {
+    "allout": "All out for {runs}. I support Pakistan. I've seen worse.",
+    "overs": "Time's up. The internet finished on {runs} for {wickets}.",
+    "record": "{runs} is the new best. I'd like it noted that I was tired."
+  }
+}
