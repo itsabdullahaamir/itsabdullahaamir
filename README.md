@@ -3,8 +3,12 @@
 You and everyone else on the internet are one batting side. I tell you what's coming, you pick a shot, and the ball gets bowled for real, right here. It takes about a minute.
 
 <!-- match:start -->
-<p align="center"><img src="assets/board-0.svg" width="100%" alt="Pixel cricket board. The internet is 0/0 after 0.0 overs. Abdullah says he is bowling a full one next."></p>
+<p align="center"><img src="assets/board-1.svg" width="100%" alt="Pixel cricket board. The internet is 2/0 after 0.1 overs. Abdullah says he is bowling a yorker next."></p>
 <p align="center"><a href="https://github.com/itsabdullahaamir/itsabdullahaamir/issues/new?title=shot%3A+drive&body=Press%20Create%20and%20leave%20the%20title%20alone.%20The%20ball%20gets%20bowled%20in%20about%20a%20minute."><img src="assets/drive.svg" height="44" alt="Drive"></a> <a href="https://github.com/itsabdullahaamir/itsabdullahaamir/issues/new?title=shot%3A+pull&body=Press%20Create%20and%20leave%20the%20title%20alone.%20The%20ball%20gets%20bowled%20in%20about%20a%20minute."><img src="assets/pull.svg" height="44" alt="Pull"></a> <a href="https://github.com/itsabdullahaamir/itsabdullahaamir/issues/new?title=shot%3A+sweep&body=Press%20Create%20and%20leave%20the%20title%20alone.%20The%20ball%20gets%20bowled%20in%20about%20a%20minute."><img src="assets/sweep.svg" height="44" alt="Sweep"></a> <a href="https://github.com/itsabdullahaamir/itsabdullahaamir/issues/new?title=shot%3A+defend&body=Press%20Create%20and%20leave%20the%20title%20alone.%20The%20ball%20gets%20bowled%20in%20about%20a%20minute."><img src="assets/defend.svg" height="44" alt="Defend"></a></p>
+
+> **[itsabdullahaamir](https://github.com/itsabdullahaamir)** chose the drive. Two. Good running, for someone sitting down.
+
+Most runs: [itsabdullahaamir](https://github.com/itsabdullahaamir) 2
 <!-- match:end -->
 
 <details>

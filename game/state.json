@@ -1,12 +1,28 @@
 {
-  "ballId": 0,
+  "ballId": 1,
   "innings": 1,
-  "runs": 0,
+  "runs": 2,
   "wickets": 0,
-  "balls": 0,
-  "next": "full",
-  "last": null,
-  "over": [],
+  "balls": 1,
+  "next": "yorker",
+  "last": {
+    "user": "itsabdullahaamir",
+    "shot": "drive",
+    "said": "full",
+    "bowled": "full",
+    "outcome": 2,
+    "line": "Two. Good running, for someone sitting down.",
+    "inningsLine": null
+  },
+  "over": [
+    2
+  ],
   "best": null,
-  "batters": {}
+  "batters": {
+    "itsabdullahaamir": {
+      "runs": 2,
+      "balls": 1,
+      "sixes": 0
+    }
+  }
 }
